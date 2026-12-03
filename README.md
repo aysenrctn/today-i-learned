@@ -74,6 +74,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Frontend Pivot: Platform Research & Evaluation](./frontend/frontend-platform-research.md)
 * [Frontend: Interview Platform Interface & User Flow](./frontend/interview-interface-layout-and-ux.md)
 * [Frontend Engineering: Assessment Interface Implementation & Component Polish](./frontend/interview-platform-ui-implementation.md)
+* [Frontend Engineering: UI Audit, Visual QA & Component Refinement Scope](./frontend/ui-audit-and-refinement-scope.md)
 
 ### 📱 Mobile Development
 * [Mobile Engineering: Flutter SDK Setup, VS Code Tooling & First Widget](./mobile/flutter-environment-setup-and-first-app.md)
