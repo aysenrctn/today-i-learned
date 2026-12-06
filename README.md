@@ -58,6 +58,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Database Engineering: DML Operations, Triggers & Ingestion Patterns](./database/oracle-dml-triggers-and-ingestion-patterns.md)
 * [Data Engineering: ETL Load Plan Performance & Execution Bottleneck Analysis](./database/etl-load-plan-performance-and-bottleneck-analysis.md)
 * [Data Engineering: ODI 12c Mapping Root-Cause Analysis & BI Reconciliation](./database/odi-mapping-root-cause-and-bi-reconciliation.md)
+* [Data Engineering: Data Mining Preprocessing, Cleaning & Quality Pipeline](./database/data-mining-preprocessing-and-cleaning.md)
 
 ### 🐳 DevOps & Cloud
 * [Full-Stack Containerization: Frontend & Backend](./devops/fullstack-docker-setup.md)
@@ -109,6 +110,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Engineering Management: Technical Knowledge Distribution & Engineering Log Synthesis](./management/knowledge-sharing-and-internship-documentation.md)
 * [Engineering Management: Weekly Team Coordination, Platform Sprint Planning & Engineering Log Synthesis](./management/weekly-coordination-loyalty-sprint-and-documentation.md)
 * [Product Strategy: Competitive Benchmarking & Feature Gap Analysis](./management/assessment-competitive-analysis-and-benchmarking.md)
+* [Engineering Management: Agile Tooling Setup (Jira & Slack) & Academic Presentation Prep](./management/community-project-jira-slack-and-presentation.md)
 
 ---
 
