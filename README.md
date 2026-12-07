@@ -111,6 +111,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Engineering Management: Weekly Team Coordination, Platform Sprint Planning & Engineering Log Synthesis](./management/weekly-coordination-loyalty-sprint-and-documentation.md)
 * [Product Strategy: Competitive Benchmarking & Feature Gap Analysis](./management/assessment-competitive-analysis-and-benchmarking.md)
 * [Engineering Management: Agile Tooling Setup (Jira & Slack) & Academic Presentation Prep](./management/community-project-jira-slack-and-presentation.md)
+* [Engineering Management: Team Kickoff, Research Delegation & Ecosystem Onboarding](./management/community-kickoff-task-delegation-and-onboarding.md)
 
 ---
 
