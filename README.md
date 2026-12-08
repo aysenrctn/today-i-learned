@@ -86,6 +86,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Git Collaboration: Merging & Conflict Resolution](./git/conflict-resolution.md)
 * [Code Quality: Logic Refactoring & UI Enhancement](./workflow/refactoring-and-ui-polish.md)
 * [Software Engineering: Technical Assessment Refactoring, Defect Resolution & PR Lifecycle](./workflow/technical-assessment-refactoring-and-pr.md)
+* [Quality Assurance: Software Testing Strategy & Test Pyramid Architecture](./workflow/test-strategy-and-qa-architecture-research.md)
 
 ### 🎨 UI/UX Design
 * [Prototyping with Figma](./ui-ux/figma-prototyping.md)
@@ -112,6 +113,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Product Strategy: Competitive Benchmarking & Feature Gap Analysis](./management/assessment-competitive-analysis-and-benchmarking.md)
 * [Engineering Management: Agile Tooling Setup (Jira & Slack) & Academic Presentation Prep](./management/community-project-jira-slack-and-presentation.md)
 * [Engineering Management: Team Kickoff, Research Delegation & Ecosystem Onboarding](./management/community-kickoff-task-delegation-and-onboarding.md)
+* [Engineering Management: Data Mining Presentation Finalization & Methodology Synthesis](./management/data-mining-presentation-finalization.md)
 
 ---
 
