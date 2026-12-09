@@ -12,6 +12,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [AI Systems: Multilingual Pipeline & Unit Cost Analysis](./ai/multilingual-pipeline-and-cost-analysis.md)
 * [AI Systems: Thesis Literature Review & Tech-Stack Justification](./ai/thesis-literature-review-and-tech-benchmarking.md)
 * [AI Systems: Thesis Literature Review & Tech-Stack Justification](./ai/thesis-document-research.md)
+* [AI Systems: Migration Network ML Pipeline, Ablation & Integration Testing](./ai/migration-network-ml-pipeline-and-ablation.md)
   
 ### 🔌API Integration
 * [Gemini API: Integration & Error Handling](./api/gemini-integration.md)
@@ -114,6 +115,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Engineering Management: Agile Tooling Setup (Jira & Slack) & Academic Presentation Prep](./management/community-project-jira-slack-and-presentation.md)
 * [Engineering Management: Team Kickoff, Research Delegation & Ecosystem Onboarding](./management/community-kickoff-task-delegation-and-onboarding.md)
 * [Engineering Management: Data Mining Presentation Finalization & Methodology Synthesis](./management/data-mining-presentation-finalization.md)
+* [Engineering Management: Strategy Alignment & Technical Methodology Documentation](./management/community-strategy-decisions-and-methodology-report.md)
 
 ---
 
