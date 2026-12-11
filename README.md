@@ -13,6 +13,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [AI Systems: Thesis Literature Review & Tech-Stack Justification](./ai/thesis-literature-review-and-tech-benchmarking.md)
 * [AI Systems: Thesis Literature Review & Tech-Stack Justification](./ai/thesis-document-research.md)
 * [AI Systems: Migration Network ML Pipeline, Ablation & Integration Testing](./ai/migration-network-ml-pipeline-and-ablation.md)
+* [AI Systems: Log-Scale Bias Correction (Smearing), Temporal Splits & Metric Calibration](./ai/migration-network-smearing-calibration-and-metrics.md)
   
 ### 🔌API Integration
 * [Gemini API: Integration & Error Handling](./api/gemini-integration.md)
@@ -77,6 +78,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Frontend: Interview Platform Interface & User Flow](./frontend/interview-interface-layout-and-ux.md)
 * [Frontend Engineering: Assessment Interface Implementation & Component Polish](./frontend/interview-platform-ui-implementation.md)
 * [Frontend Engineering: UI Audit, Visual QA & Component Refinement Scope](./frontend/ui-audit-and-refinement-scope.md)
+* [Frontend Engineering: CV Ingestion UX Flow & AI Frontend Skill Configuration](./frontend/cv-ingestion-ux-and-frontend-skills.md)
 
 ### 📱 Mobile Development
 * [Mobile Engineering: Flutter SDK Setup, VS Code Tooling & First Widget](./mobile/flutter-environment-setup-and-first-app.md)
@@ -116,6 +118,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Engineering Management: Team Kickoff, Research Delegation & Ecosystem Onboarding](./management/community-kickoff-task-delegation-and-onboarding.md)
 * [Engineering Management: Data Mining Presentation Finalization & Methodology Synthesis](./management/data-mining-presentation-finalization.md)
 * [Engineering Management: Strategy Alignment & Technical Methodology Documentation](./management/community-strategy-decisions-and-methodology-report.md)
+* [Engineering Management: Backend Plan Review & Community Launch Branding](./management/backend-plan-review-and-community-branding.md)
 
 ---
 
