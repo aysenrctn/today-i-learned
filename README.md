@@ -15,6 +15,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [AI Systems: Migration Network ML Pipeline, Ablation & Integration Testing](./ai/migration-network-ml-pipeline-and-ablation.md)
 * [AI Systems: Log-Scale Bias Correction (Smearing), Temporal Splits & Metric Calibration](./ai/migration-network-smearing-calibration-and-metrics.md)
 * [AI Systems: Macroeconomic Feature Alignment, Output Schema Finalization & PR Approval](./ai/migration-network-macro-features-and-pr-approval.md)
+* [AI Systems: Hyperparameter-Tuned Evaluation, Model Selection & Metric Synchronization](./ai/migration-network-tuned-metrics-and-model-selection.md)
   
 ### 🔌API Integration
 * [Gemini API: Integration & Error Handling](./api/gemini-integration.md)
@@ -32,6 +33,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Business Intelligence: Qlik Access Provisioning & Dashboard Metrics Audit](./architecture/qlik-interface-and-metrics-validation.md)
 * [System Architecture: Legacy Pipeline Refactoring vs. Modern Schema Migration](./architecture/legacy-refactoring-vs-schema-migration.md)
 * [Architecture: Gap Analysis & Server Infrastructure Evaluation](./architecture/system-gap-analysis-and-server-evaluation.md)
+* [System Architecture: Email Verification Enforcement & Account Security Contract](./architecture/email-verification-security-and-api-contract.md)
 
 ### 🗄️ Database Management
 * [PostgreSQL Setup & Tooling](./database/postgresql-setup.md)
@@ -91,6 +93,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Code Quality: Logic Refactoring & UI Enhancement](./workflow/refactoring-and-ui-polish.md)
 * [Software Engineering: Technical Assessment Refactoring, Defect Resolution & PR Lifecycle](./workflow/technical-assessment-refactoring-and-pr.md)
 * [Quality Assurance: Software Testing Strategy & Test Pyramid Architecture](./workflow/test-strategy-and-qa-architecture-research.md)
+* [Software Engineering: Frontend-Backend Contract Audit & Cross-Branch PR Review](./workflow/frontend-backend-contract-audit-and-pr-review.md)
 
 ### 🎨 UI/UX Design
 * [Prototyping with Figma](./ui-ux/figma-prototyping.md)
