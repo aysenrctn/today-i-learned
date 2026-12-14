@@ -16,6 +16,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [AI Systems: Log-Scale Bias Correction (Smearing), Temporal Splits & Metric Calibration](./ai/migration-network-smearing-calibration-and-metrics.md)
 * [AI Systems: Macroeconomic Feature Alignment, Output Schema Finalization & PR Approval](./ai/migration-network-macro-features-and-pr-approval.md)
 * [AI Systems: Hyperparameter-Tuned Evaluation, Model Selection & Metric Synchronization](./ai/migration-network-tuned-metrics-and-model-selection.md)
+* [AI Systems: Thesis Methodology Roadmap, Dataset & Framework Scoping](./ai/thesis-methodology-roadmap-and-dataset-scoping.md)
   
 ### 🔌API Integration
 * [Gemini API: Integration & Error Handling](./api/gemini-integration.md)
