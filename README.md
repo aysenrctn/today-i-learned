@@ -34,6 +34,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [System Architecture: Legacy Pipeline Refactoring vs. Modern Schema Migration](./architecture/legacy-refactoring-vs-schema-migration.md)
 * [Architecture: Gap Analysis & Server Infrastructure Evaluation](./architecture/system-gap-analysis-and-server-evaluation.md)
 * [System Architecture: Email Verification Enforcement & Account Security Contract](./architecture/email-verification-security-and-api-contract.md)
+* [System Architecture: Frontend Design Review & Backend Architectural Decisions](./architecture/frontend-design-review-and-backend-decisions.md)
 
 ### 🗄️ Database Management
 * [PostgreSQL Setup & Tooling](./database/postgresql-setup.md)
@@ -125,6 +126,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Engineering Management: Strategy Alignment & Technical Methodology Documentation](./management/community-strategy-decisions-and-methodology-report.md)
 * [Engineering Management: Backend Plan Review & Community Launch Branding](./management/backend-plan-review-and-community-branding.md)
 * [Engineering Management: Multi-Admin Governance, Email Workflows & Jira Task Allocation](./management/community-product-decisions-and-jira-assignment.md)
+* [Engineering Management: Data Mining Presentation Rehearsal & Technical Delivery Prep](./management/data-mining-presentation-rehearsal.md)
 
 ---
 
