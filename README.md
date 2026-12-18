@@ -96,12 +96,14 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Software Engineering: Technical Assessment Refactoring, Defect Resolution & PR Lifecycle](./workflow/technical-assessment-refactoring-and-pr.md)
 * [Quality Assurance: Software Testing Strategy & Test Pyramid Architecture](./workflow/test-strategy-and-qa-architecture-research.md)
 * [Software Engineering: Frontend-Backend Contract Audit & Cross-Branch PR Review](./workflow/frontend-backend-contract-audit-and-pr-review.md)
+* [Software Engineering: Backend Decision Audit & Pull Request Review Feedback](./workflow/backend-pr-review-and-decision-audit.md)
 
 ### 🎨 UI/UX Design
 * [Prototyping with Figma](./ui-ux/figma-prototyping.md)
 * [Admin Dashboard: Ad Panel Interface Design](./ui-ux/ad-panel-design.md)
 * [Portfolio Design: Architecture & Showcase Strategy](./ui-ux/developer-portfolio-showcase-strategy.md)
 * [UI/UX Design: Community Platform Interface Architecture & User-Centric Layouts](./ui-ux/community-platform-interface-design.md)
+* [UI/UX Design: Community Platform Interface Iteration & Layout Refinement](./ui-ux/community-platform-ui-iterations.md)
 
 ### 📢 Project Management
 * [Progress Report & Roadmap Planning](./management/project-reporting-roadmap.md)
@@ -128,6 +130,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Engineering Management: Backend Plan Review & Community Launch Branding](./management/backend-plan-review-and-community-branding.md)
 * [Engineering Management: Multi-Admin Governance, Email Workflows & Jira Task Allocation](./management/community-product-decisions-and-jira-assignment.md)
 * [Engineering Management: Data Mining Presentation Rehearsal & Technical Delivery Prep](./management/data-mining-presentation-rehearsal.md)
+* [Engineering Management: Project Committee Progress Deck & Milestone Synthesis](./management/committee-progress-presentation-prep.md)
 
 ---
 
