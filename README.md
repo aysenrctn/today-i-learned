@@ -17,6 +17,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [AI Systems: Macroeconomic Feature Alignment, Output Schema Finalization & PR Approval](./ai/migration-network-macro-features-and-pr-approval.md)
 * [AI Systems: Hyperparameter-Tuned Evaluation, Model Selection & Metric Synchronization](./ai/migration-network-tuned-metrics-and-model-selection.md)
 * [AI Systems: Thesis Methodology Roadmap, Dataset & Framework Scoping](./ai/thesis-methodology-roadmap-and-dataset-scoping.md)
+* [AI Systems: Reproducible XGBoost Runs, 2020 Sensitivity Analysis & Final Results Write-Up](./ai/migration-network-reproducibility-sensitivity-and-report-finalization.md)
   
 ### 🔌API Integration
 * [Gemini API: Integration & Error Handling](./api/gemini-integration.md)
@@ -97,6 +98,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Quality Assurance: Software Testing Strategy & Test Pyramid Architecture](./workflow/test-strategy-and-qa-architecture-research.md)
 * [Software Engineering: Frontend-Backend Contract Audit & Cross-Branch PR Review](./workflow/frontend-backend-contract-audit-and-pr-review.md)
 * [Software Engineering: Backend Decision Audit & Pull Request Review Feedback](./workflow/backend-pr-review-and-decision-audit.md)
+* [Software Engineering: Frontend Test Infrastructure Review, E2E Coverage Audit & Jira–Code Reconciliation](./workflow/test-coverage-audit-and-jira-status-reconciliation.md)
 
 ### 🎨 UI/UX Design
 * [Prototyping with Figma](./ui-ux/figma-prototyping.md)
