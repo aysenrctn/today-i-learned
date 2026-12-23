@@ -18,6 +18,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [AI Systems: Hyperparameter-Tuned Evaluation, Model Selection & Metric Synchronization](./ai/migration-network-tuned-metrics-and-model-selection.md)
 * [AI Systems: Thesis Methodology Roadmap, Dataset & Framework Scoping](./ai/thesis-methodology-roadmap-and-dataset-scoping.md)
 * [AI Systems: Reproducible XGBoost Runs, 2020 Sensitivity Analysis & Final Results Write-Up](./ai/migration-network-reproducibility-sensitivity-and-report-finalization.md)
+* [AI Systems: Cross-Section Consistency Review & Careful Causal Wording in an SNA Report](./ai/migration-network-cross-section-consistency-review.md)
   
 ### 🔌API Integration
 * [Gemini API: Integration & Error Handling](./api/gemini-integration.md)
@@ -37,6 +38,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Architecture: Gap Analysis & Server Infrastructure Evaluation](./architecture/system-gap-analysis-and-server-evaluation.md)
 * [System Architecture: Email Verification Enforcement & Account Security Contract](./architecture/email-verification-security-and-api-contract.md)
 * [System Architecture: Frontend Design Review & Backend Architectural Decisions](./architecture/frontend-design-review-and-backend-decisions.md)
+* [System Architecture: Privacy by Design, Data Minimization in Exports & Reverse-Proxy IP Trust](./architecture/privacy-by-design-data-minimization-and-proxy-trust.md)
 
 ### 🗄️ Database Management
 * [PostgreSQL Setup & Tooling](./database/postgresql-setup.md)
@@ -85,6 +87,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Frontend Engineering: Assessment Interface Implementation & Component Polish](./frontend/interview-platform-ui-implementation.md)
 * [Frontend Engineering: UI Audit, Visual QA & Component Refinement Scope](./frontend/ui-audit-and-refinement-scope.md)
 * [Frontend Engineering: CV Ingestion UX Flow & AI Frontend Skill Configuration](./frontend/cv-ingestion-ux-and-frontend-skills.md)
+* [Frontend Engineering: Replacing Mock Data with a Real API, Data Loading Hook & Account Settings](./frontend/api-integration-community-pages-and-account-settings.md)
 
 ### 📱 Mobile Development
 * [Mobile Engineering: Flutter SDK Setup, VS Code Tooling & First Widget](./mobile/flutter-environment-setup-and-first-app.md)
