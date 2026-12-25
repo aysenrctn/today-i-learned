@@ -39,6 +39,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [System Architecture: Email Verification Enforcement & Account Security Contract](./architecture/email-verification-security-and-api-contract.md)
 * [System Architecture: Frontend Design Review & Backend Architectural Decisions](./architecture/frontend-design-review-and-backend-decisions.md)
 * [System Architecture: Privacy by Design, Data Minimization in Exports & Reverse-Proxy IP Trust](./architecture/privacy-by-design-data-minimization-and-proxy-trust.md)
+* [System Architecture: Data Retention Policy, Collection Minimization & Least-Privilege Visibility](./architecture/data-retention-policy-and-collection-minimization.md)
 
 ### 🗄️ Database Management
 * [PostgreSQL Setup & Tooling](./database/postgresql-setup.md)
@@ -88,6 +89,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Frontend Engineering: UI Audit, Visual QA & Component Refinement Scope](./frontend/ui-audit-and-refinement-scope.md)
 * [Frontend Engineering: CV Ingestion UX Flow & AI Frontend Skill Configuration](./frontend/cv-ingestion-ux-and-frontend-skills.md)
 * [Frontend Engineering: Replacing Mock Data with a Real API, Data Loading Hook & Account Settings](./frontend/api-integration-community-pages-and-account-settings.md)
+* [Frontend Engineering: Admin Panel API Integration, Safe Partial Updates & Stacked Pull Requests](./frontend/admin-panel-api-integration-and-stacked-prs.md)
 
 ### 📱 Mobile Development
 * [Mobile Engineering: Flutter SDK Setup, VS Code Tooling & First Widget](./mobile/flutter-environment-setup-and-first-app.md)
