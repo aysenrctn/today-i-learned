@@ -90,6 +90,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Frontend Engineering: CV Ingestion UX Flow & AI Frontend Skill Configuration](./frontend/cv-ingestion-ux-and-frontend-skills.md)
 * [Frontend Engineering: Replacing Mock Data with a Real API, Data Loading Hook & Account Settings](./frontend/api-integration-community-pages-and-account-settings.md)
 * [Frontend Engineering: Admin Panel API Integration, Safe Partial Updates & Stacked Pull Requests](./frontend/admin-panel-api-integration-and-stacked-prs.md)
+* [Frontend Engineering: Event Management Panel, Optimistic Attendance & Closing an Access-Control Gap](./frontend/event-management-panel-optimistic-ui-and-access-control.md)
 
 ### 📱 Mobile Development
 * [Mobile Engineering: Flutter SDK Setup, VS Code Tooling & First Widget](./mobile/flutter-environment-setup-and-first-app.md)
@@ -138,6 +139,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Engineering Management: Multi-Admin Governance, Email Workflows & Jira Task Allocation](./management/community-product-decisions-and-jira-assignment.md)
 * [Engineering Management: Data Mining Presentation Rehearsal & Technical Delivery Prep](./management/data-mining-presentation-rehearsal.md)
 * [Engineering Management: Project Committee Progress Deck & Milestone Synthesis](./management/committee-progress-presentation-prep.md)
+* [Engineering Management: Shared Inbox Runbook, Response Templates & Privacy Backlog Planning](./management/shared-inbox-runbook-and-privacy-backlog.md)
 
 ---
 
