@@ -40,6 +40,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [System Architecture: Frontend Design Review & Backend Architectural Decisions](./architecture/frontend-design-review-and-backend-decisions.md)
 * [System Architecture: Privacy by Design, Data Minimization in Exports & Reverse-Proxy IP Trust](./architecture/privacy-by-design-data-minimization-and-proxy-trust.md)
 * [System Architecture: Data Retention Policy, Collection Minimization & Least-Privilege Visibility](./architecture/data-retention-policy-and-collection-minimization.md)
+* [System Architecture: Pre-Pilot System Review, Abuse Cases, Email Reliability & Launch Readiness](./architecture/pre-pilot-system-review-abuse-cases-and-reliability.md)
 
 ### 🗄️ Database Management
 * [PostgreSQL Setup & Tooling](./database/postgresql-setup.md)
