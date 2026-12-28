@@ -71,6 +71,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Data Engineering: ETL Load Plan Performance & Execution Bottleneck Analysis](./database/etl-load-plan-performance-and-bottleneck-analysis.md)
 * [Data Engineering: ODI 12c Mapping Root-Cause Analysis & BI Reconciliation](./database/odi-mapping-root-cause-and-bi-reconciliation.md)
 * [Data Engineering: Data Mining Preprocessing, Cleaning & Quality Pipeline](./database/data-mining-preprocessing-and-cleaning.md)
+* [Data Analysis: Removing Synthetic Values, Fixing 32-bit Overflow & Rebuilding a Popularity Metric](./database/data-integrity-synthetic-values-and-int64-overflow.md)
 
 ### 🐳 DevOps & Cloud
 * [Full-Stack Containerization: Frontend & Backend](./devops/fullstack-docker-setup.md)
@@ -92,6 +93,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Frontend Engineering: Replacing Mock Data with a Real API, Data Loading Hook & Account Settings](./frontend/api-integration-community-pages-and-account-settings.md)
 * [Frontend Engineering: Admin Panel API Integration, Safe Partial Updates & Stacked Pull Requests](./frontend/admin-panel-api-integration-and-stacked-prs.md)
 * [Frontend Engineering: Event Management Panel, Optimistic Attendance & Closing an Access-Control Gap](./frontend/event-management-panel-optimistic-ui-and-access-control.md)
+* [Frontend Engineering: Server-Side Link Previews, Gated Legal Pages & a Lightweight "Report" Flow](./frontend/link-previews-legal-pages-and-content-reporting.md)
 
 ### 📱 Mobile Development
 * [Mobile Engineering: Flutter SDK Setup, VS Code Tooling & First Widget](./mobile/flutter-environment-setup-and-first-app.md)
@@ -106,6 +108,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Software Engineering: Frontend-Backend Contract Audit & Cross-Branch PR Review](./workflow/frontend-backend-contract-audit-and-pr-review.md)
 * [Software Engineering: Backend Decision Audit & Pull Request Review Feedback](./workflow/backend-pr-review-and-decision-audit.md)
 * [Software Engineering: Frontend Test Infrastructure Review, E2E Coverage Audit & Jira–Code Reconciliation](./workflow/test-coverage-audit-and-jira-status-reconciliation.md)
+* [Software Engineering: Packaging a Data Mining Project for Submission with a Single-Language Codebase](./workflow/course-project-submission-packaging.md)
 
 ### 🎨 UI/UX Design
 * [Prototyping with Figma](./ui-ux/figma-prototyping.md)
@@ -141,6 +144,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Engineering Management: Data Mining Presentation Rehearsal & Technical Delivery Prep](./management/data-mining-presentation-rehearsal.md)
 * [Engineering Management: Project Committee Progress Deck & Milestone Synthesis](./management/committee-progress-presentation-prep.md)
 * [Engineering Management: Shared Inbox Runbook, Response Templates & Privacy Backlog Planning](./management/shared-inbox-runbook-and-privacy-backlog.md)
+* [Engineering Management: Pilot Scope Decisions, Privacy-Aware Notification Specs & Stakeholder Questions](./management/pilot-scope-decisions-and-stakeholder-questions.md)
 
 ---
 
