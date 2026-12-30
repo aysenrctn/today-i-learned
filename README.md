@@ -145,6 +145,7 @@ A collection of concise write-ups on my daily technical discoveries, engineering
 * [Engineering Management: Project Committee Progress Deck & Milestone Synthesis](./management/committee-progress-presentation-prep.md)
 * [Engineering Management: Shared Inbox Runbook, Response Templates & Privacy Backlog Planning](./management/shared-inbox-runbook-and-privacy-backlog.md)
 * [Engineering Management: Pilot Scope Decisions, Privacy-Aware Notification Specs & Stakeholder Questions](./management/pilot-scope-decisions-and-stakeholder-questions.md)
+* [Engineering Management: Content Moderation Runbook, Least-Privilege Temporary Access & Privacy Notice Updates](./management/content-moderation-runbook-and-temporary-admin-access.md)
 
 ---
 
